@@ -1,0 +1,24 @@
+{
+  "name": "parcial2",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000P\u0000a\u0000r\u0000c\u0000i\u0000a\u0000l\u00002\u0000_\u0000P\u0000W\u0000_\u0000S\u0000E\u0000C\u00000\u00002\u0000_\u0000C\u00002\u0000_\u00002\u00000\u00002\u00005\u0000_\u00000\u00000\u00005\u00004\u00003\u00009\u00002\u00004\u0000\r\u0000 \u0000",
+  "main": "data.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DiegoIPH/Parcial2_PW_SEC02_C2_2025_00543924.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DiegoIPH/Parcial2_PW_SEC02_C2_2025_00543924/issues"
+  },
+  "homepage": "https://github.com/DiegoIPH/Parcial2_PW_SEC02_C2_2025_00543924#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
